@@ -55,7 +55,7 @@
 | Project | Role | Stack |
 |---|---|---|
 | **Keepsa** · 위치 기반 서비스 (출시 준비 중) | Backend · PR 52 | FastAPI · PostgreSQL · Redis |
-| [**불앤베어**](https://github.com/ricky00-dev/bull-and-bear) · AI 토론 모의투자 교육 서비스 (졸업 전시 학과 우수작 🏆) | Backend · Web · PR 76 | Spring Boot · PostgreSQL · SSE |
+| [**불앤베어**](https://github.com/ricky00-dev/bull-and-bear) · AI 토론 모의투자 교육 서비스 (SW중심대학사업단 캡스톤 페스티벌 장려상 🏆) | Backend · Web · PR 76 | Spring Boot · PostgreSQL · SSE |
 | [**Mask Aligner**](https://github.com/dku-signal/mask-aligner-vision) · 비전 기반 웨이퍼 자동 정렬 장비 SW (캡스톤디자인 경진대회 은상 🥈) | Vision · 제어 SW (SW 3인 공동 개발) | Python · OpenCV · YOLO · Arduino |
 | **[Union](https://github.com/dku-union/union-app-backend)** · 대학생 미니앱 슈퍼앱 | Backend · PR 30 | Spring Boot · Redis · FCM |
 
